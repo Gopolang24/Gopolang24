@@ -181,7 +181,7 @@ A machine-learning classification project comparing multiple modelling approache
 
 An analysis of hospital readmission data with particular attention to how statistical comparisons can be misleading when datasets are not examined carefully.
 
-The project includes an **ethics-focused analysis** alongside the technical work.
+The project also considers how data quality, sampling and statistical comparisons can affect the conclusions drawn from healthcare data.
 
 **Stack:** Python • Pandas • Seaborn • Matplotlib
 
@@ -213,6 +213,8 @@ The current version of the project uses **synthetically generated data** designe
 The purpose of using synthetic data is to develop and test the **data science workflow, feature engineering, modelling approach and analytical methodology** before incorporating appropriate real-world datasets.
 
 The results are therefore **not presented as empirical evidence or actual breed recommendations**. Future development will involve replacing the synthetic dataset with suitable real-world agricultural, environmental and livestock data and evaluating how the model performs under real-world conditions.
+
+Technologies: Python • Pandas • NumPy • Scikit-learn • GeoPandas • Folium • Matplotlib
 
 This project is an example of how I like to approach problems: combining **mathematics, programming, machine learning and domain knowledge** to build a framework that can eventually be tested against real-world data.
 
@@ -252,8 +254,9 @@ I try to ask better questions:
 * What are the limitations?
 * What could go wrong if someone used this model?
 
-That mindset is something I'm continuing to develop across my projects.
+Some of my projects have involved finding problems that weren't immediately obvious, such as hidden missing values, multicollinearity, imbalanced classes, model-performance issues and misleading comparisons.
 
+I find this part of data science particularly interesting because a technically correct model can still produce a poor decision if the underlying problem or data is misunderstood.
 ---
 
 # 📚 Education & Development
@@ -281,6 +284,21 @@ Developing practical skills across:
 * Data Visualisation
 * Data Engineering concepts
 
+### CHPC & NITheCS Coding Summer School
+
+Completed training covering areas including:
+
+Python
+Pandas
+ETL
+Exploratory Data Analysis
+Bash
+Probability & Statistics
+Machine Learning
+Artificial Intelligence
+Computational Thinking
+Python best practices
+
 ### ☁️ Cloud & Data Engineering
 
 I'm also expanding my knowledge of **AWS and modern data architecture**, including:
@@ -297,8 +315,7 @@ I'm also expanding my knowledge of **AWS and modern data architecture**, includi
 ---
 
 # 📈 What I'm Currently Building
-
-I'm currently focused on becoming stronger across the entire data stack.
+I'm currently focused on strengthening my skills across Data Science, Machine Learning, Analytics and Data Engineering.
 
 ```text
         RAW DATA
