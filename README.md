@@ -1,41 +1,354 @@
-# Hi, I'm Gopolang
+# Hi, I'm Gopolang Mmutlwane 👋
 
-I work through machine learning problems the way an engineer debugs code: find what is actually broken, fix it, and report the real numbers, not the flattering ones. I hold a BSc in Mathematical Sciences (Mathematics and Computer Science) from the University of Johannesburg, and I'm currently completing a Postgraduate Diploma in Data Science.
+### Data Science • Machine Learning • Analytics • Python
 
-**Portfolio:** [gopolang-portfolio-5dts.onrender.com](https://gopolang-portfolio-5dts.onrender.com)
+I’m a **Mathematical Sciences graduate** with a background in **Mathematics and Computer Science**, currently building deeper expertise in **Data Science and Data Engineering**.
 
-## What I work on
+I enjoy working on problems where the difficult part isn't simply training a model, but understanding **the data, the assumptions, the failure points, and what the result actually means**.
 
-- **Credit risk modeling.** Rebuilt a broken loan-default neural network from deliberately flawed production code, added SHAP explainability tied to South Africa's National Credit Act adverse-action requirement (ROC-AUC 0.774, average precision 0.302 versus a 0.107 baseline).
-- **Business impact modeling.** Turned a booking-prediction confusion matrix into a real Rand-denominated cost-benefit case, not just an accuracy score.
-- **Data quality debugging.** Caught 11 hidden missing values invisible to standard null-checks and a multicollinearity bug that had flipped a coefficient's sign in a churn model.
-- **Ethics-aware analysis.** Flagged a biased sample-size comparison in a 100k+ patient healthcare dataset before it could mislead.
+My approach is simple:
 
-## Featured projects
+> **Understand the problem → understand the data → build → test → question the result → improve.**
 
-| Project | What it does | Stack |
-|---|---|---|
-| [thuso-bank-analytics](https://github.com/Gopolang24/thuso-bank-analytics) | Credit risk neural network and customer segmentation for a retail bank | TensorFlow, SHAP, Scikit-learn |
-| [British_Airways-_Customer_Booking_Prediction](https://github.com/Gopolang24/British_Airways-_Customer_Booking_Prediction) | Booking prediction with cost-benefit business framing | Scikit-learn, imbalanced-learn |
-| [kopano-mobile-churn-prediction](https://github.com/Gopolang24/kopano-mobile-churn-prediction) | Churn prediction with data-quality debugging | Scikit-learn, Pandas |
-| [smartshop-purchase-intention](https://github.com/Gopolang24/smartshop-purchase-intention) | Purchase-intention classification, 3-model comparison | Scikit-learn, Pandas |
-| [diabetes-readmission-analysis](https://github.com/Gopolang24/diabetes-readmission-analysis) | Hospital readmission analysis with an integrated ethics audit | Python, Pandas, Seaborn |
+I'm particularly interested in **machine learning, data analytics, predictive modelling, data pipelines, and using data to solve practical problems**.
 
-## Tech stack
+🌐 **Portfolio:** [gopolang-portfolio-5dts.onrender.com](https://gopolang-portfolio-5dts.onrender.com)
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Scikit--learn](https://img.shields.io/badge/-Scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
+---
 
-## Currently
+## 🧠 What I Like Working On
 
-Completing a Postgraduate Diploma in Data Science, and working through AWS Certified Data Engineer Associate coursework: ETL/ELT pipelines, data lakes and warehouses, lakehouse architecture, and S3/EBS/EFS.
+### Machine Learning
 
-## Get in touch
+I build and evaluate models for problems such as:
 
-- Email: pantsog24@gmail.com
-- LinkedIn: [linkedin.com/in/gopolang-mmutlwane](https://linkedin.com/in/gopolang-mmutlwane)
+* Classification and prediction
+* Customer churn
+* Credit risk
+* Customer segmentation
+* Purchase behaviour
+* Healthcare analytics
+* Feature engineering
+* Model evaluation and interpretability
+
+I'm interested in more than just getting a high accuracy score. I want to understand **why a model performs the way it does and whether the result is actually useful**.
+
+### 📊 Data Analytics
+
+I enjoy taking messy datasets and turning them into something that can support a decision.
+
+This includes:
+
+* Exploratory data analysis
+* Data cleaning
+* Statistical analysis
+* Feature investigation
+* Data visualisation
+* Business-oriented analysis
+* Identifying data-quality problems
+* Communicating findings
+
+### ⚙️ Data Engineering
+
+I'm increasingly moving toward the engineering side of data.
+
+I'm learning and working with concepts including:
+
+* ETL / ELT
+* Data pipelines
+* Data lakes
+* Data warehouses
+* Lakehouse architecture
+* AWS
+* S3
+* Data modelling
+* SQL
+* Data transformation
+
+My goal is to understand the **whole data lifecycle**, from raw data to a usable model, dashboard, or decision.
+
+---
+
+# 🛠️ Tech Stack
+
+### Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat\&logo=python\&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat\&logo=postgresql\&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat\&logo=cplusplus\&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat\&logo=openjdk\&logoColor=white)
+
+### Data Science & Machine Learning
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat\&logo=pandas\&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat\&logo=numpy\&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat\&logo=scikit-learn\&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat\&logo=tensorflow\&logoColor=white)
+![SHAP](https://img.shields.io/badge/SHAP-Interpretability-222222?style=flat)
+
+### Visualisation & Analytics
+
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat\&logo=python\&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat\&logo=python\&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat\&logo=plotly\&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat\&logo=streamlit\&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat\&logo=powerbi\&logoColor=black)
+
+### Databases & Engineering
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat\&logo=mysql\&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat\&logo=amazonaws\&logoColor=white)
+![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=flat\&logo=amazons3\&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat\&logo=git\&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat\&logo=github\&logoColor=white)
+
+---
+
+# 🚀 Featured Projects
+
+I prefer projects where there is an actual problem to investigate rather than projects that simply demonstrate that I can import a machine-learning library.
+
+### 🏦 [Thuso Bank Analytics](https://github.com/Gopolang24/thuso-bank-analytics)
+
+**Credit risk modelling + customer segmentation**
+
+A retail banking analytics project involving credit-risk prediction and customer segmentation.
+
+**Focus areas:**
+
+* Neural-network modelling
+* Model evaluation
+* Customer segmentation
+* Feature analysis
+* SHAP explainability
+* Credit-risk interpretation
+
+**Stack:** Python • TensorFlow • Scikit-learn • SHAP • Pandas
+
+---
+
+### ✈️ [British Airways Customer Booking Prediction](https://github.com/Gopolang24/British_Airways-_Customer_Booking_Prediction)
+
+**Predictive modelling with business-impact analysis**
+
+A customer booking prediction project focused on more than simply maximising classification performance.
+
+The project investigates how model predictions can translate into **business decisions and financial consequences**, using the confusion matrix to reason about the cost of different prediction outcomes.
+
+**Stack:** Python • Scikit-learn • Pandas • imbalanced-learn
+
+---
+
+### 📱 [Kopano Mobile Churn Prediction](https://github.com/Gopolang24/kopano-mobile-churn-prediction)
+
+**Customer churn + data-quality investigation**
+
+A churn-prediction project that demonstrates the importance of validating the dataset before trusting a model.
+
+The analysis investigates issues such as:
+
+* Missing values
+* Feature relationships
+* Multicollinearity
+* Model behaviour
+* Interpretability
+
+**Stack:** Python • Pandas • Scikit-learn • Matplotlib
+
+---
+
+### 🛒 [SmartShop Purchase Intention](https://github.com/Gopolang24/smartshop-purchase-intention)
+
+**Customer behaviour classification**
+
+A machine-learning classification project comparing multiple modelling approaches for predicting purchase intention.
+
+**Focus areas:**
+
+* Exploratory data analysis
+* Feature preparation
+* Classification
+* Model comparison
+* Evaluation
+
+**Stack:** Python • Pandas • Scikit-learn
+
+---
+
+### 🏥 [Diabetes Readmission Analysis](https://github.com/Gopolang24/diabetes-readmission-analysis)
+
+**Healthcare analytics + responsible data analysis**
+
+An analysis of hospital readmission data with particular attention to how statistical comparisons can be misleading when datasets are not examined carefully.
+
+The project includes an **ethics-focused analysis** alongside the technical work.
+
+**Stack:** Python • Pandas • Seaborn • Matplotlib
+
+---
+
+# 🌱 Beyond the Typical ML Projects
+
+One area I'm particularly interested in is **agricultural data science**.
+
+I'm developing a cattle **breed suitability modelling project for South Africa**, combining environmental, agricultural, geographic and livestock-related variables to investigate which cattle breeds may be better suited to different regions.
+
+The project explores variables such as:
+
+* Rainfall
+* Temperature
+* NDVI / forage availability
+* Elevation
+* Soil characteristics
+* Disease risk
+* Farm size
+* Market accessibility
+* Livestock productivity
+* Climate projections
+
+This is the type of project I enjoy most: combining **mathematics + programming + domain knowledge + data** to investigate a real-world problem.
+
+---
+
+# 🔬 How I Approach Projects
+
+I don't want my repositories to be collections of notebooks that end with:
+
+```text
+Accuracy: 94.7%
+```
+
+I try to ask better questions:
+
+**Before modelling**
+
+* Is the data actually trustworthy?
+* What does each variable represent?
+* Are there hidden missing values?
+* Are there leakage risks?
+* Are the classes imbalanced?
+* What assumptions are being made?
+
+**During modelling**
+
+* Why was this model chosen?
+* What is the appropriate evaluation metric?
+* What happens when the model is wrong?
+* Are the results stable?
+* Can the predictions be explained?
+
+**After modelling**
+
+* Does the model solve the original problem?
+* Is the result useful in the real world?
+* What are the limitations?
+* What could go wrong if someone used this model?
+
+That mindset is something I'm continuing to develop across my projects.
+
+---
+
+# 📚 Education & Development
+
+### 🎓 BSc Mathematical Sciences
+
+**University of Johannesburg**
+
+Majors:
+
+* Mathematics
+* Computer Science
+
+My mathematical background has given me a strong interest in **statistics, modelling, optimisation, probability and problem solving**, while Computer Science has given me the tools to turn those ideas into working software.
+
+### 🎓 Postgraduate Diploma in Data Science
+
+Developing practical skills across:
+
+* Machine Learning
+* Data Analytics
+* Python
+* SQL
+* Statistics
+* Data Visualisation
+* Data Engineering concepts
+
+### ☁️ Cloud & Data Engineering
+
+I'm also expanding my knowledge of **AWS and modern data architecture**, including:
+
+* S3
+* IAM
+* VPC
+* Data lakes
+* Data warehouses
+* Lakehouse architecture
+* ETL / ELT
+* Data pipelines
+
+---
+
+# 📈 What I'm Currently Building
+
+I'm currently focused on becoming stronger across the entire data stack.
+
+```text
+        RAW DATA
+           │
+           ▼
+      DATA ENGINEERING
+           │
+      ETL / ELT / SQL
+           │
+           ▼
+     DATA ANALYTICS
+           │
+      EDA / STATISTICS
+           │
+           ▼
+     MACHINE LEARNING
+           │
+    MODELLING / EVALUATION
+           │
+           ▼
+       DEPLOYMENT
+           │
+           ▼
+   BUSINESS / REAL-WORLD
+        DECISIONS
+```
+
+Rather than specialising too early, I'm trying to understand how these pieces fit together.
+
+---
+
+# 🎯 What I'm Looking For
+
+I'm interested in opportunities where I can work with:
+
+**Data Science • Machine Learning • Data Analytics • Data Engineering • Business Intelligence**
+
+Especially environments where I can learn from experienced engineers, analysts and data scientists while contributing to real projects.
+
+I'm particularly interested in problems where **data, mathematics and software engineering intersect**.
+
+---
+
+# 🤝 Let's Connect
+
+If you're interested in data, machine learning, analytics, engineering, agriculture technology, or just building interesting things with Python, feel free to connect.
+
+🌐 **Portfolio:**
+https://gopolang-portfolio-5dts.onrender.com
+
+💼 **LinkedIn:**
+https://linkedin.com/in/gopolang-mmutlwane
+
+📧 **Email:**
+[pantsog24@gmail.com](mailto:pantsog24@gmail.com)
+
+---
+
+### ⭐ Thanks for visiting my GitHub.
+
+Most of what you'll find here is me **learning by building, breaking things, investigating why they broke, and trying to build them better the second time.**
