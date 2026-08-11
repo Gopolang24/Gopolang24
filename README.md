@@ -336,7 +336,7 @@ I'm interested in opportunities where I can work with:
 
 **Data Science • Machine Learning • Data Analytics • Data Engineering • Business Intelligence**
 
-Especially environments where I can learn from experienced engineers, analysts and data scientists while contributing to real projects.
+Especially environments where I can learn from experienced engineers, analysts and data scientists while contributing to real projects and continue developing both my technical and problem-solving skills..
 
 I'm particularly interested in problems where **data, mathematics and software engineering intersect**.
 
