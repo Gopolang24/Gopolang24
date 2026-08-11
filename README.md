@@ -191,7 +191,7 @@ The project includes an **ethics-focused analysis** alongside the technical work
 
 One area I'm particularly interested in is **agricultural data science**.
 
-I'm developing a cattle **breed suitability modelling project for South Africa**, combining environmental, agricultural, geographic and livestock-related variables to investigate which cattle breeds may be better suited to different regions.
+I'm developing a **cattle breed suitability modelling project for South Africa**, exploring how environmental, agricultural, geographic and livestock-related variables could be combined to estimate breed suitability across different regions.
 
 The project explores variables such as:
 
@@ -206,7 +206,15 @@ The project explores variables such as:
 * Livestock productivity
 * Climate projections
 
-This is the type of project I enjoy most: combining **mathematics + programming + domain knowledge + data** to investigate a real-world problem.
+### Data Note
+
+The current version of the project uses **synthetically generated data** designed to represent plausible relationships between environmental, agricultural and livestock factors.
+
+The purpose of using synthetic data is to develop and test the **data science workflow, feature engineering, modelling approach and analytical methodology** before incorporating appropriate real-world datasets.
+
+The results are therefore **not presented as empirical evidence or actual breed recommendations**. Future development will involve replacing the synthetic dataset with suitable real-world agricultural, environmental and livestock data and evaluating how the model performs under real-world conditions.
+
+This project is an example of how I like to approach problems: combining **mathematics, programming, machine learning and domain knowledge** to build a framework that can eventually be tested against real-world data.
 
 ---
 
