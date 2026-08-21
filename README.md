@@ -187,6 +187,16 @@ The project also considers how data quality, sampling and statistical comparison
 
 ---
 
+### 🛍️ [Retail Sales Analytics: MySQL Star Schema](https://github.com/gopolangmmutlwane/retail-sales-sql-project)
+
+**Data engineering + SQL analytics**
+
+Designed a full star schema (fact_sales, dim_date, dim_category) for a raw retail export, then ran a 12-point data quality audit and chose to keep a 70-row cost-versus-price anomaly as a documented, queryable finding rather than deleting it.
+
+**Stack:** MySQL • SQL
+
+---
+
 # 🌱 Beyond the Typical ML Projects
 
 One area I'm particularly interested in is **agricultural data science**.
