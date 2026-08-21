@@ -108,7 +108,7 @@ My goal is to understand the **whole data lifecycle**, from raw data to a usable
 
 I prefer projects where there is an actual problem to investigate rather than projects that simply demonstrate that I can import a machine-learning library.
 
-### 🏦 [Thuso Bank Analytics](https://github.com/Gopolang24/thuso-bank-analytics)
+### 🏦 [Thuso Bank Analytics](https://github.com/gopolangmmutlwane/thuso-bank-analytics)
 
 **Credit risk modelling + customer segmentation**
 
@@ -127,7 +127,7 @@ A retail banking analytics project involving credit-risk prediction and customer
 
 ---
 
-### ✈️ [British Airways Customer Booking Prediction](https://github.com/Gopolang24/British_Airways-_Customer_Booking_Prediction)
+### ✈️ [British Airways Customer Booking Prediction](https://github.com/gopolangmmutlwane/British_Airways-_Customer_Booking_Prediction)
 
 **Predictive modelling with business-impact analysis**
 
@@ -139,7 +139,7 @@ The project investigates how model predictions can translate into **business dec
 
 ---
 
-### 📱 [Kopano Mobile Churn Prediction](https://github.com/Gopolang24/kopano-mobile-churn-prediction)
+### 📱 [Kopano Mobile Churn Prediction](https://github.com/gopolangmmutlwane/kopano-mobile-churn-prediction)
 
 **Customer churn + data-quality investigation**
 
@@ -157,7 +157,7 @@ The analysis investigates issues such as:
 
 ---
 
-### 🛒 [SmartShop Purchase Intention](https://github.com/Gopolang24/smartshop-purchase-intention)
+### 🛒 [SmartShop Purchase Intention](https://github.com/gopolangmmutlwane/smartshop-purchase-intention)
 
 **Customer behaviour classification**
 
@@ -175,7 +175,7 @@ A machine-learning classification project comparing multiple modelling approache
 
 ---
 
-### 🏥 [Diabetes Readmission Analysis](https://github.com/Gopolang24/diabetes-readmission-analysis)
+### 🏥 [Diabetes Readmission Analysis](https://github.com/gopolangmmutlwane/diabetes-readmission-analysis)
 
 **Healthcare analytics + responsible data analysis**
 
