@@ -1,6 +1,6 @@
 # Hi, I'm Gopolang Mmutlwane 👋
 
-### Data Science • Machine Learning • Analytics • Python
+### Data Science • Machine Learning • Analytics • Mathematical Science
 
 I’m a **Mathematical Sciences graduate** with a background in **Mathematics and Computer Science**, currently building deeper expertise in **Data Science and Data Engineering**.
 
